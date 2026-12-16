@@ -191,7 +191,7 @@ I'm a machine learning engineer with **2.5+ years** of experience across an AI i
 
 ### Education
 
-**M.S., Engineering Science (Data Science)**, University at Buffalo (SUNY), 2024–2025
+**M.S., Engineering Science (Data Science)**, University at Buffalo (SUNY), 2024–2025<br>
 Coursework in machine learning, computer vision and deep learning, including GANs and reinforcement learning.
 
 **B.Tech, Minerals, Metallurgical and Materials Engineering**, IIT Bhubaneswar, 2019–2023
