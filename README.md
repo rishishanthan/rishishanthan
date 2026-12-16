@@ -52,7 +52,7 @@ I'm a data and AI engineer with **2.5+ years** of hands-on experience across AI/
 | 🎨 | [**DDIM Inpainting**](https://github.com/rishishanthan/ddim-mnist-inpainting) | From-scratch UNet with self-attention, v-prediction, cosine schedule, EMA and deterministic DDIM sampling with data consistency | 14.41 dB PSNR on the masked region |
 | 🏥 | [**Hospital Length of Stay**](https://github.com/rishishanthan/Hospital-Length-of-Stay-Prediction) | Four DL architectures (MLP, LSTM, attention, Word2Vec) predicting COVID-19 inpatient length of stay on 508 patients | Self-attention best, R² 0.52 |
 | 🍇 | [**Blackberry-Lime Classifier**](https://github.com/rishishanthan/blackberry-lime-visual-classifier) | Original 6K-image dataset (published on Kaggle) + two-stage ResNet-18 classifier → [**Live App**](https://huggingface.co/spaces/brs13/blackberry-lime-classifier) | 100% / 99% accuracy |
-| 🧠 | [**Transformer from Scratch**](https://github.com/rishishanthan/transformer-from-scratch-seq) | Encoder + decoder with sinusoidal positional encoding and multi-head attention on Yelp Polarity | 79% test accuracy |
+| 🧠 | [**Transformer Sentiment Classifier**](https://github.com/rishishanthan/transformer-from-scratch-seq) | Hand-written embeddings and sinusoidal positional encoding on a 4-layer PyTorch Transformer encoder (8 heads), trained from random initialization on Yelp Polarity | 79% test accuracy |
 | 📈 | [**LSTM Stock + VaR**](https://github.com/rishishanthan/lstm-stock-forecasting-with-var) | Next-day forecasting with Value-at-Risk quantification on Dropbox stock | MAPE 1.51%, R² 0.908 |
 | 🧮 | [**From-Scratch MLP**](https://github.com/rishishanthan/handwritten-digits-and-faces-mlp) | Hand-coded forward pass, backpropagation and L2 regularization — no autograd. MNIST + CelebA faces | 95% / 85% test |
 | 📷 | [**Camera Calibration**](https://github.com/rishishanthan/camera-geometry-calibration) | DLT + SVD camera calibration from scratch — intrinsic & extrinsic decomposition | Pure NumPy |
@@ -73,7 +73,7 @@ Co-authored · Cleveland Heart Disease DB · LogReg vs Random Forest · Flask we
 <summary><b>🧠 Deep Learning & Generative Models</b> (click to expand)</summary>
 
 - [ddim-mnist-inpainting](https://github.com/rishishanthan/ddim-mnist-inpainting) — DDIM diffusion with a from-scratch UNet, v-prediction, EMA
-- [transformer-from-scratch-seq](https://github.com/rishishanthan/transformer-from-scratch-seq) — Transformer encoder+decoder on Yelp Polarity
+- [transformer-from-scratch-seq](https://github.com/rishishanthan/transformer-from-scratch-seq) — Transformer encoder classifier on Yelp Polarity (hand-written embeddings and positional encoding, PyTorch encoder layers)
 - [lstm-sentiment-analysis](https://github.com/rishishanthan/lstm-sentiment-analysis) — Baseline LSTM vs frozen-GloVe BiGRU on IMDB 50K (81.8%)
 - [anomaly-detection-autoencoders](https://github.com/rishishanthan/anomaly-detection-autoencoders) — Dense autoencoder on NAB CloudWatch data
 - [lstm-stock-forecasting-with-var](https://github.com/rishishanthan/lstm-stock-forecasting-with-var) — LSTM + Value-at-Risk on stock data
