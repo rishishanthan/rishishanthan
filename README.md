@@ -195,3 +195,5 @@ I'm a machine learning engineer with **2.5+ years** of experience across an AI i
 Coursework in machine learning, computer vision and deep learning, including GANs and reinforcement learning.
 
 **B.Tech, Minerals, Metallurgical and Materials Engineering**, IIT Bhubaneswar, 2019–2023
+
+**Databricks Academy**: Get Started Days (Data Engineering + Generative AI), course completed January 2026
